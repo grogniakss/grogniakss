@@ -84,7 +84,7 @@ Accurately reproducing known APT group TTPs with realism and precision.
 | | |
 |:--|:--|
 | **C2 Frameworks** | ![Adaptix](https://img.shields.io/badge/Adaptix-00FF66?style=flat-square&labelColor=0d1a0d) ![Havoc](https://img.shields.io/badge/Havoc-00CC44?style=flat-square&labelColor=0d1a0d) ![Cobalt Strike](https://img.shields.io/badge/Cobalt_Strike-009933?style=flat-square&labelColor=0d1a0d) ![Sliver](https://img.shields.io/badge/Sliver-007722?style=flat-square&labelColor=0d1a0d) ![Mythic](https://img.shields.io/badge/Mythic-005511?style=flat-square&labelColor=0d1a0d) |
-| **Languages** | ![Claude Code](https://img.shields.io/badge/Claude_Code-CC93D8?style=flat-square&logo=anthropic&logoColor=white&labelColor=150d1a) ![Python](https://img.shields.io/badge/Python-4FC3F7?style=flat-square&logo=python&logoColor=white&labelColor=0d1520) ![C](https://img.shields.io/badge/C-4FC3F7?style=flat-square&logo=c&logoColor=white&labelColor=0d1520) ![PowerShell](https://img.shields.io/badge/PowerShell-0288D1?style=flat-square&logo=powershell&logoColor=white&labelColor=0d1520) ![Bash](https://img.shields.io/badge/Bash-0277BD?style=flat-square&logo=gnubash&logoColor=white&labelColor=0d1520)  |
+| **Languages** | ![Claude Code](https://img.shields.io/badge/Claude_Code-CE93D8?style=flat-square&logo=anthropic&logoColor=white&labelColor=150d1a) ![Python](https://img.shields.io/badge/Python-4FC3F7?style=flat-square&logo=python&logoColor=white&labelColor=0d1520) ![C](https://img.shields.io/badge/C-4FC3F7?style=flat-square&logo=c&logoColor=white&labelColor=0d1520) ![PowerShell](https://img.shields.io/badge/PowerShell-0288D1?style=flat-square&logo=powershell&logoColor=white&labelColor=0d1520) ![Bash](https://img.shields.io/badge/Bash-0277BD?style=flat-square&logo=gnubash&logoColor=white&labelColor=0d1520) |
 | **Evasion & Injection** | ![BOF](https://img.shields.io/badge/Beacon_Object_Files-CE93D8?style=flat-square&labelColor=150d1a) ![DPAPI](https://img.shields.io/badge/DPAPI-AB47BC?style=flat-square&labelColor=150d1a) ![Indirect Syscalls](https://img.shields.io/badge/Indirect_Syscalls-8E24AA?style=flat-square&labelColor=150d1a) ![Process Injection](https://img.shields.io/badge/Process_Injection-6A1B9A?style=flat-square&labelColor=150d1a) |
 | **Active Directory** | ![BloodHound](https://img.shields.io/badge/BloodHound-FFB74D?style=flat-square&labelColor=1a1200) ![Impacket](https://img.shields.io/badge/Impacket-FFA726?style=flat-square&labelColor=1a1200) ![Rubeus](https://img.shields.io/badge/Rubeus-FB8C00?style=flat-square&labelColor=1a1200) ![CrackMapExec](https://img.shields.io/badge/CrackMapExec-E65100?style=flat-square&labelColor=1a1200) |
 | **Recon & Exploitation** | ![Metasploit](https://img.shields.io/badge/Metasploit-4FC3F7?style=flat-square&labelColor=0d1520) ![Nmap](https://img.shields.io/badge/Nmap-0288D1?style=flat-square&labelColor=0d1520) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FFB74D?style=flat-square&labelColor=1a1200) |
@@ -100,7 +100,7 @@ Accurately reproducing known APT group TTPs with realism and precision.
 <tr>
 <td width="50%" valign="top">
 
-![](https://img.shields.io/badge/yummy--secrets-SHIPPED-00FF66?style=for-the-badge&labelColor=0d1a0d)
+![](https://img.shields.io/badge/yummy--secrets-PRIVATE_RELEASE-CE93D8?style=for-the-badge&labelColor=150d1a)
 
 In-memory BOF that extracts and decrypts **cookies, saved passwords & Discord tokens** across 7 targets.  
 Zero disk artifacts. Runs natively inside the **Adaptix C2** agent.
@@ -113,7 +113,7 @@ Zero disk artifacts. Runs natively inside the **Adaptix C2** agent.
 </td>
 <td width="50%" valign="top">
 
-![](https://img.shields.io/badge/unggoy--loader-SHIPPED-4FC3F7?style=for-the-badge&labelColor=0d1520)
+![](https://img.shields.io/badge/unggoy--loader-PRIVATE_RELEASE-CE93D8?style=for-the-badge&labelColor=150d1a)
 
 Modular, stealthy **shellcode execution framework** built for Red Teaming & adversary simulation.  
 Small footprint. Agile. Bypasses sophisticated defenses through technical ingenuity.
@@ -143,10 +143,11 @@ Small footprint. Agile. Bypasses sophisticated defenses through technical ingenu
 <tr>
 <td width="50%" valign="top">
 
-**✅ Shipped**
+**🔒 Private Release**
 
-![](https://img.shields.io/badge/yummy--secrets-100%25-00FF66?style=flat-square&labelColor=0d1a0d) In-memory credential & token harvesting BOF  
-![](https://img.shields.io/badge/unggoy--loader-100%25-00FF66?style=flat-square&labelColor=0d1a0d) Modular shellcode execution framework
+![](https://img.shields.io/badge/yummy--secrets-100%25-CE93D8?style=flat-square&labelColor=150d1a) In-memory credential & token harvesting BOF
+
+![](https://img.shields.io/badge/unggoy--loader-100%25-CE93D8?style=flat-square&labelColor=150d1a) Modular shellcode execution framework
 
 </td>
 <td width="50%" valign="top">
